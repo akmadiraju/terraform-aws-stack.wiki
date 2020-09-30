@@ -1,1 +1,1 @@
-elb terraform
+[ASG](https://github.com/akmadiraju/terraform-aws-stack/wiki/ASG)
